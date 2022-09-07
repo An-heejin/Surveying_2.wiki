@@ -1,7 +1,8 @@
 My name is 안희진.  
 I am majoring in civil engineering.  
 I am 21 years old.  
-I like to watch baseball(Lotte Giants).  
+I live in Busan.  
+I like to watch baseball(Lotte Giants),drama(빅마우스),youtube.  
 Do you like KakaoTalk emoticons?   
 I like KakaoTalk emoticon '앙꼬'.   
 This is a picture of '앙꼬'
