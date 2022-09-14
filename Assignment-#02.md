@@ -21,5 +21,16 @@
 ![image](https://user-images.githubusercontent.com/112999828/190062049-9c5c0a56-fa73-4305-bd3b-698869567cb0.png)
 
 4.
+    
+![image](https://user-images.githubusercontent.com/112999828/190065164-efe494dc-d95a-4a2f-a5cc-b42ae6e874f9.png)
+
+![image](https://user-images.githubusercontent.com/112999828/190065318-b1512484-497d-482d-8e81-035c8ce50154.png)
+
+![image](https://user-images.githubusercontent.com/112999828/190066458-41ff5447-583d-4fca-8ba0-d89e89308d94.png)
+  
+
+
+
+
 
 
