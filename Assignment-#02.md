@@ -2,3 +2,15 @@
 ![image](https://user-images.githubusercontent.com/112999828/190060373-cdd93d13-5f73-4089-96c1-5ed90fd654f9.png)
 
 ![image](https://user-images.githubusercontent.com/112999828/190060573-df01b15c-099c-4393-9685-b466bb30e2e8.png)
+
+1-(2) fly-tipping 다운로드
+![image](https://user-images.githubusercontent.com/112999828/190060917-768e8509-7c66-4166-ba5f-97043a405f5b.png)
+
+![image](https://user-images.githubusercontent.com/112999828/190061049-9e6ebbb6-1a4c-41d6-a9ed-7e39a757bf10.png)
+
+2 정리
+![image](https://user-images.githubusercontent.com/112999828/190061248-269513ef-4307-4d5d-b64d-5d9d9c16936d.png)
+
+![image](https://user-images.githubusercontent.com/112999828/190061302-c6b75702-2b35-47d6-9e4a-7fbe3451c107.png)
+
+3.
