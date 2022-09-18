@@ -1,4 +1,4 @@
-#1.install.packages(c("sf", "tmap", "tmaptools", "RSQLite", "tidyverse"),   
+1.install.packages(c("sf", "tmap", "tmaptools", "RSQLite", "tidyverse"),   
                  repos = "https://www.stats.bris.ac.uk/R/")  
 ![image](https://user-images.githubusercontent.com/112999828/190915133-8aeabfdc-f340-4ea8-83e6-70593a305c86.png)
 
@@ -21,7 +21,11 @@ shape <- st_read("C:/Users/1dksg/OneDrive/바탕 화면/측량학/과제 2/stati
 shape %>%   
   st_geometry() %>%  
   plot()    
-![image](https://user-images.githubusercontent.com/112999828/190916800-7de23006-f918-4c25-9cd2-de90dee4da25.png)
+![image](https://user-images.githubusercontent.com/112999828/190916800-7de23006-f918-4c25-9cd2-de90dee4da25.png)  
+ 
+
+
+
 
 
 
