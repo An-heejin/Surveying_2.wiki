@@ -21,7 +21,17 @@ shape <- st_read("C:/Users/1dksg/OneDrive/바탕 화면/측량학/과제 2/stati
 shape %>%   
   st_geometry() %>%  
   plot()    
-![image](https://user-images.githubusercontent.com/112999828/190916800-7de23006-f918-4c25-9cd2-de90dee4da25.png)  
+![image](https://user-images.githubusercontent.com/112999828/190916800-7de23006-f918-4c25-9cd2-de90dee4da25.png)    
+
+
+6.library(tidyverse)  
+#this needs to be your file path again  
+mycsv <- read_csv("C:/Users/1dksg/OneDrive/바탕 화면/측량학/과제 2/flytipping_borough.csv",locale = locale("ko", encoding = "euc-kr"))  
+![image](https://user-images.githubusercontent.com/112999828/190919452-94f4b3a3-112c-4a1e-af6f-acfd74977a52.png)
+
+
+7.
+
  
 
 
