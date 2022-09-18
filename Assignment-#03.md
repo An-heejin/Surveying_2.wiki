@@ -30,7 +30,28 @@ mycsv <- read_csv("C:/Users/1dksg/OneDrive/바탕 화면/측량학/과제 2/flyt
 ![image](https://user-images.githubusercontent.com/112999828/190919452-94f4b3a3-112c-4a1e-af6f-acfd74977a52.png)
 
 
-7.
+7.mycsv   
+shape <- shape%>%   
+  merge(.,   
+        mycsv,   
+        by.x="GSS_CODE",    
+        by.y="Row_Labels")     
+shape%>%   
+  head(shape, n=10)  
+![image](https://user-images.githubusercontent.com/112999828/190922821-3d8bfd60-cb8e-4249-9596-d3bd67b39247.png)  
+
+
+8.library(tmap)  
+tmap_mode("plot")  
+# change the fill to your column name if different  
+shape %>%  
+  qtm(.,fill = "2011-12")  
+![image](https://user-images.githubusercontent.com/112999828/190922867-3c5a6102-d237-40b4-a8bf-7bb611146a54.png)  
+
+9.
+
+
+
 
  
 
