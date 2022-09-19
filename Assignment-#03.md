@@ -57,6 +57,12 @@ shape %>%
 ![image](https://user-images.githubusercontent.com/112999828/190922867-3c5a6102-d237-40b4-a8bf-7bb611146a54.png)  
 
 9.
+shape %>%  
+  st_write(.,"C:/Users/1dksg/OneDrive/바탕 화면/측량학/과제 2.gpkg",  
+           "london_boroughs_fly_tipping",  
+           delete_layer=TRUE)  
+
+![image](https://user-images.githubusercontent.com/112999828/190967886-e4cd2b9f-46f2-484b-be1d-a703a3b0cfb4.png)
 
 
 
