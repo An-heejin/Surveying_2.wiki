@@ -1,4 +1,4 @@
-# 1.install.packages(c("sf", "tmap", "tmaptools", "RSQLite", "tidyverse"),   
+# 1.  install.packages(c("sf", "tmap", "tmaptools", "RSQLite", "tidyverse"),   
                  repos = "https://www.stats.bris.ac.uk/R/")  
   
 ![image](https://user-images.githubusercontent.com/112999828/190915133-8aeabfdc-f340-4ea8-83e6-70593a305c86.png)
