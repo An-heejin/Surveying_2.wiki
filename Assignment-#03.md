@@ -70,7 +70,16 @@ con %>%
 ![image](https://user-images.githubusercontent.com/112999828/190969306-8a1e3ff4-782a-4320-bbec-bfaa8b6a9e4a.png)
   
 
-11.
+11.con %>%   
+  dbWriteTable(.,  
+               "original_csv",  
+               mycsv,  
+               overwrite=TRUE)  
+
+con %>%   
+  dbDisconnect()  
+
+![image](https://user-images.githubusercontent.com/112999828/191400358-422b43bc-9622-4b3f-a695-05a3792abbe5.png)
 
 
 
