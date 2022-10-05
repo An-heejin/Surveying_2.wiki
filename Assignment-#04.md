@@ -53,12 +53,69 @@ plot(jan)
 ![image](https://user-images.githubusercontent.com/112999828/193196532-81b4cdf0-42c4-4a87-a8a3-93e8b26cfe04.png)  
 
 # 9  
-set the proj 4 to a new object  
-newproj<-"+proj=moll +lon_0=0 +x_0=0 +y_0=0 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"  
-get the jan raster and give it the new proj4  
-pr1 <- jan %>%  
-  projectRaster(., crs=newproj)  
-plot(pr1)   
+look in our folder, find the files that end with .tif and   
+library(fs)  
+dir_info("w3/")  
+  
+library(tidyverse)  
+listfiles<-dir_info("w3/") %>%  
+  filter(str_detect(path, ".tif")) %>%  
+  dplyr::select(path)%>%  
+  pull()  
+  
+have a look at the file names   
+listfiles  
+
+
+![image](https://user-images.githubusercontent.com/112999828/193980984-2176b5c3-a199-444c-b3e3-7223b4d0ab7e.png)  
+
+# 10   
+worldclimtemp <- listfiles %>%  
+  stack()  
+
+have a look at the raster stack  
+worldclimtemp  
+
+![image](https://user-images.githubusercontent.com/112999828/193981837-bf6d3f01-8060-4804-a98d-f6e06135a872.png)  
+
+# 11  
+ access the january layer  
+worldclimtemp[[1]]    
+![image](https://user-images.githubusercontent.com/112999828/193982110-3098014e-c8f9-4c81-a9c0-fc1d7a3fd82f.png)  
+
+# 12  
+access the january layer  
+worldclimtemp[[1]]  
+
+month <- c("Jan", "Feb", "Mar", "Apr", "May", "Jun",   
+           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")  
+
+names(worldclimtemp) <- month  
+
+worldclimtemp$Jan  
+![image](https://user-images.githubusercontent.com/112999828/193982367-d5d1ec20-4bd9-41fb-935c-4950246c7794.png)  
+
+# 13   
+site <- c("Brisbane", "Melbourne", "Perth", "Sydney", "Broome", "Darwin", "Orange",   
+          "Bunbury", "Cairns", "Adelaide", "Gold Coast", "Canberra", "Newcastle",   
+          "Wollongong", "Logan City" )  
+lon <- c(153.03, 144.96, 115.86, 151.21, 122.23, 130.84, 149.10, 115.64, 145.77,   
+         138.6, 153.43, 149.13, 151.78, 150.89, 153.12)  
+lat <- c(-27.47, -37.91, -31.95, -33.87, 17.96, -12.46, -33.28, -33.33, -16.92,   
+         -34.93, -28, -35.28, -32.93, -34.42, -27.64)  
+#Put all of this inforamtion into one list   
+samples <- data.frame(site, lon, lat, row.names="site")  
+# Extract the data from the Rasterstack for all points   
+AUcitytemp<- raster::extract(worldclimtemp, samples)  
+  
+Aucitytemp2 <- AUcitytemp %>%   
+  as_tibble()%>%   
+  add_column(Site = site, .before = "Jan")  
+![image](https://user-images.githubusercontent.com/112999828/193982556-bc1a2622-1ba2-44f2-9c1e-a34d14a2b24a.png)
+  
+
+
+
 
 
 
