@@ -105,7 +105,7 @@ lat <- c(-27.47, -37.91, -31.95, -33.87, 17.96, -12.46, -33.28, -33.33, -16.92,
          -34.93, -28, -35.28, -32.93, -34.42, -27.64)  
 #Put all of this inforamtion into one list   
 samples <- data.frame(site, lon, lat, row.names="site")  
-# Extract the data from the Rasterstack for all points   
+Extract the data from the Rasterstack for all points   
 AUcitytemp<- raster::extract(worldclimtemp, samples)  
   
 Aucitytemp2 <- AUcitytemp %>%   
