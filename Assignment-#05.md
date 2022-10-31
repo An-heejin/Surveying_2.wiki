@@ -13,7 +13,7 @@
 ## Air b n b data load  
 ![image](https://user-images.githubusercontent.com/112999828/198929103-ddc6b2a7-be78-454e-bc5c-a947f6520463.png)  
 ![image](https://user-images.githubusercontent.com/112999828/198929629-33987a5b-355c-4123-b88d-4e9cc13d2a1e.png)  
-![image](https://user-images.githubusercontent.com/112999828/198930089-c156eea7-fd31-47aa-a2d0-cc5fd094e2cd.png)
+
 
   
 
