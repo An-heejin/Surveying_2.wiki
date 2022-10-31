@@ -9,7 +9,10 @@
 ## hotels are within the Lonon boroughs  
 ![image](https://user-images.githubusercontent.com/112999828/198928396-472c9740-a7e8-44d7-a9bb-206520f4843a.png)   
 ## count our hotels per London borough  
-![image](https://user-images.githubusercontent.com/112999828/198928782-acd7495b-d06f-4b9f-aac4-6a159d32969f.png)
+![image](https://user-images.githubusercontent.com/112999828/198928782-acd7495b-d06f-4b9f-aac4-6a159d32969f.png)  
+## Air b n b data load  
+![image](https://user-images.githubusercontent.com/112999828/198929103-ddc6b2a7-be78-454e-bc5c-a947f6520463.png)
+
 
 
 
