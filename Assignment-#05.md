@@ -7,7 +7,8 @@
 ## To get only the hotels out of our OSM data  
 ![image](https://user-images.githubusercontent.com/112999828/198928093-749a2c9c-7913-41f0-a09f-2e450be397ee.png)  
 ## hotels are within the Lonon boroughs  
-![image](https://user-images.githubusercontent.com/112999828/198928396-472c9740-a7e8-44d7-a9bb-206520f4843a.png)  
+![image](https://user-images.githubusercontent.com/112999828/198928396-472c9740-a7e8-44d7-a9bb-206520f4843a.png)   
+## count our hotels per London borough  
 ![image](https://user-images.githubusercontent.com/112999828/198928782-acd7495b-d06f-4b9f-aac4-6a159d32969f.png)
 
 
